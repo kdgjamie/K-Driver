@@ -1,11 +1,11 @@
 // 최종 자료가 준비되면 빈 문자열 안에 파일 경로 또는 공개 URL을 입력합니다.
 const links = {
-  code: '',
+  code: 'https://github.com/gofltms33-maker/Team-9_K-driver',
   pdf: '', // 예: 'presentation.pdf'
-  full: '', // 예: 'videos/full.mp4'
-  s1: '', // 예: 'videos/s1.mp4'
-  s2: '',
-  s3: '',
+  full: 'videos/full.mp4', // 예: 'videos/full.mp4'
+  s1: 'videos/s1.mp4', // 예: 'videos/s1.mp4'
+  s2: 'videos/s2.mp4',
+  s3: 'videos/s3.mp4',
   s4: 'videos/s4.mp4'
 };
 for (const [key,label] of [['code','Code'],['pdf','PDF']]) {
@@ -20,7 +20,7 @@ for (const key of ['full','s1','s2','s3','s4']) {
   const slot = document.getElementById(`${key}-media`);
   const video = document.createElement('video');
   video.src = links[key]; video.controls = true; video.preload = 'metadata'; video.playsInline = true;
-  if (key === 's4') {
+  if (key !== 'full') {
     video.autoplay = true; video.loop = true; video.defaultMuted = true; video.muted = true;
   }
   slot.append(video); slot.hidden = false;
