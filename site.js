@@ -1,7 +1,7 @@
 // 최종 자료가 준비되면 빈 문자열 안에 파일 경로 또는 공개 URL을 입력합니다.
 const links = {
   code: 'https://github.com/gofltms33-maker/Team-9_K-driver',
-  pdf: '', // 예: 'presentation.pdf'
+  pdf: 'https://1drv.ms/b/c/35F91CA89AD2C688/IQDmQJYrEUs8R6uqxB4coMufAa-Q6R_OXdXAMj-7nPfgj2g?e=AIstNi', // 예: 'presentation.pdf'
   full: 'videos/full.mp4', // 예: 'videos/full.mp4'
   s1: 'videos/s1.mp4', // 예: 'videos/s1.mp4'
   s2: 'videos/s2.mp4',
